@@ -1,0 +1,1 @@
+The SecureCredential project is developed in Android Studio on Windows 10.
